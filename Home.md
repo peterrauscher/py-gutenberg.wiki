@@ -1,1 +1,1 @@
-Welcome to the py-gutenberg wiki!
+[Read the documentation!](https://github.com/peterrauscher/py-gutenberg/wiki/Documentation)
